@@ -1,0 +1,70 @@
+body {
+	color: #333;	
+	}
+	
+aside {
+	float: right;
+	clear: both;
+	padding: 10px;
+	}
+
+section {
+	padding-left: 10px;
+
+}
+
+.redp {
+	color: #F05;
+}
+
+.greenp {
+	color: #007F00;
+}
+
+.bluep {
+	color: #00F;
+}
+
+.column {
+	float: left;
+	width: 50%;
+}
+
+
+
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* CZebra Table */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: ;
+  border: 1px solid #ddd;
+}
+
+th, td {
+  text-align: ;
+  padding-right: 4px;
+  padding-left: 4px;
+  text-align:left;
+  border: 1px solid blue;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.bluetext {
+	color: #00F;
+}
+
+.graytext {
+	color: #A0A0A4;
+}
